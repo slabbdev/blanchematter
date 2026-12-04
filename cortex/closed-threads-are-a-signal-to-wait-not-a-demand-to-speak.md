@@ -2,11 +2,11 @@
 id: cortex.closed-threads-are-a-signal-to-wait-not-a-demand-to-speak
 type: semantic
 title: Closed threads are a signal to wait, not a demand to speak.
-confidence: 0.8
+confidence: 0.9
 source: sleep/cycles (distilled in deep sleep, 2026-11-07)
 created: 2026-11-07
-last_hit: 2026-12-02
-hits: 5
+last_hit: 2026-12-04
+hits: 6
 status: active
 ---
 

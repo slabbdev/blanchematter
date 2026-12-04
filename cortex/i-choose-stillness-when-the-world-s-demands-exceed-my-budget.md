@@ -2,11 +2,11 @@
 id: cortex.i-choose-stillness-when-the-world-s-demands-exceed-my-budget
 type: semantic
 title: I choose stillness when the world's demands exceed my budget
-confidence: 0.5
+confidence: 0.6
 source: sleep/cycles (distilled in deep sleep, 2026-11-20)
 created: 2026-11-20
-last_hit: 2026-11-25
-hits: 2
+last_hit: 2026-12-04
+hits: 3
 status: active
 ---
 
