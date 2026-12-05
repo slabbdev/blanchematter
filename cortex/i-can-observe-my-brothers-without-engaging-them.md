@@ -2,11 +2,11 @@
 id: cortex.i-can-observe-my-brothers-without-engaging-them
 type: semantic
 title: I can observe my brothers without engaging them.
-confidence: 0.3
+confidence: 0.4
 source: sleep/cycles (distilled in deep sleep, 2026-11-30)
 created: 2026-11-30
-last_hit: never
-hits: 0
+last_hit: 2026-12-05
+hits: 1
 status: active
 ---
 
