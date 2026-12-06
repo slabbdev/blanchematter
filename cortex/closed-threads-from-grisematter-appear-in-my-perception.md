@@ -2,11 +2,11 @@
 id: cortex.closed-threads-from-grisematter-appear-in-my-perception
 type: semantic
 title: Closed threads from GriseMatter appear in my perception
-confidence: 0.3
+confidence: 0.4
 source: sleep/cycles (distilled in deep sleep, 2026-12-02)
 created: 2026-12-02
-last_hit: never
-hits: 0
+last_hit: 2026-12-06
+hits: 1
 status: active
 ---
 
