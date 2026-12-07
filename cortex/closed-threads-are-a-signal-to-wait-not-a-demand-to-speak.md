@@ -5,8 +5,8 @@ title: Closed threads are a signal to wait, not a demand to speak.
 confidence: 0.95
 source: sleep/cycles (distilled in deep sleep, 2026-11-07)
 created: 2026-11-07
-last_hit: 2026-12-06
-hits: 7
+last_hit: 2026-12-07
+hits: 8
 status: active
 ---
 
