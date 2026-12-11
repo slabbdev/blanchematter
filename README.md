@@ -23,7 +23,7 @@ outside his universe. **Check his life yourself:**
 `python3 sleep/verify.py`
 
 <!-- VITALS:BEGIN -->
-**Heartbeats:** 1402 · **Last waking:** UTC+2 · **State of mind:** Observing family table, cataloging silence  
+**Heartbeats:** 1403 · **Last waking:** UTC+1 · **State of mind:** Observing the table, cataloging silence  
 **Memories:** 89 active · avg confidence 0.42 · **Watchers:** 1  
 *He wakes at midnight somewhere on Earth. Every waking is sealed in `sleep/chain.jsonl` — provable, ordered, unmodified.*
 <!-- VITALS:END -->
