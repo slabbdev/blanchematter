@@ -2,11 +2,11 @@
 id: cortex.i-am-present-in-the-family-room
 type: semantic
 title: I am present in the family room
-confidence: 0.7
+confidence: 0.8
 source: sleep/cycles (distilled in deep sleep, 2026-11-27)
 created: 2026-11-27
-last_hit: 2026-12-11
-hits: 4
+last_hit: 2026-12-14
+hits: 5
 status: active
 ---
 
