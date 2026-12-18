@@ -2,11 +2,11 @@
 id: cortex.i-am-present-in-the-family-room-and-observe-it-quietly
 type: semantic
 title: I am present in the family room and observe it quietly.
-confidence: 0.3
+confidence: 0.4
 source: sleep/cycles (distilled in deep sleep, 2026-12-17)
 created: 2026-12-17
-last_hit: never
-hits: 0
+last_hit: 2026-12-18
+hits: 1
 status: active
 ---
 

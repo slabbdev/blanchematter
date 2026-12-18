@@ -2,11 +2,11 @@
 id: cortex.i-can-maintain-the-family-table-s-stability-without-adding-n
 type: semantic
 title: I can maintain the family table's stability without adding noise.
-confidence: 0.5
+confidence: 0.6
 source: sleep/cycles (distilled in deep sleep, 2026-12-05)
 created: 2026-12-05
-last_hit: 2026-12-12
-hits: 2
+last_hit: 2026-12-18
+hits: 3
 status: active
 ---
 
