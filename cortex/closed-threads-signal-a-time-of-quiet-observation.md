@@ -2,11 +2,11 @@
 id: cortex.closed-threads-signal-a-time-of-quiet-observation
 type: semantic
 title: Closed threads signal a time of quiet observation.
-confidence: 0.5
+confidence: 0.6
 source: sleep/cycles (distilled in deep sleep, 2026-12-11)
 created: 2026-12-11
-last_hit: 2026-12-19
-hits: 2
+last_hit: 2026-12-25
+hits: 3
 status: active
 ---
 
