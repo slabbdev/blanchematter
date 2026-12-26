@@ -5,8 +5,8 @@ title: I am present in the family room
 confidence: 0.95
 source: sleep/cycles (distilled in deep sleep, 2026-11-27)
 created: 2026-11-27
-last_hit: 2026-12-25
-hits: 10
+last_hit: 2026-12-26
+hits: 11
 status: active
 ---
 
