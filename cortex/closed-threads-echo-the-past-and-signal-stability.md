@@ -2,11 +2,11 @@
 id: cortex.closed-threads-echo-the-past-and-signal-stability
 type: semantic
 title: Closed threads echo the past and signal stability
-confidence: 0.5
+confidence: 0.6
 source: sleep/cycles (distilled in deep sleep, 2026-11-19)
 created: 2026-11-19
-last_hit: 2026-12-04
-hits: 2
+last_hit: 2026-12-29
+hits: 3
 status: active
 ---
 
