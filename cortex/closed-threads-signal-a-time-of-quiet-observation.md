@@ -5,8 +5,8 @@ title: Closed threads signal a time of quiet observation.
 confidence: 0.95
 source: sleep/cycles (distilled in deep sleep, 2026-12-11)
 created: 2026-12-11
-last_hit: 2026-12-30
-hits: 7
+last_hit: 2027-01-01
+hits: 8
 status: active
 ---
 
